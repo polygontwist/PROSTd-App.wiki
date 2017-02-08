@@ -9,6 +9,6 @@ Dazu wird die Projket-ID benötig. Diese ist unter dem Tab "Projekte" und klick 
 
 In der "style.css" schreibe man folgendes: 
 
-`.monatsliste .projektitem .testprojekt123 {background-color: #ff0000;}`
+`.monatsliste .testprojekt123 {background-color: #ff0000;}`
 
 Nach dem Neustart ist der Eintrag rot (#ff0000) hinterlegt.
