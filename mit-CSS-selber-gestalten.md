@@ -6,6 +6,8 @@ Im Datenverzeichnis ist eine Datei "style.css" anzulegen. Findet PROSTd beim sta
 ## Beispiele
 
 ### Projketitem in der Monatsliste einfärben
+![itemrot](https://cloud.githubusercontent.com/assets/3751286/22729328/94ce138a-ede2-11e6-864c-63643940bf4e.png)
+
 Dazu wird die Projket-ID benötig. Diese ist unter dem Tab "Projekte" und klick auf das entsprechende Projket zu finden. Sie steht ganz oben. In diesem Beispiel nehme ich mal an sie hieße "testprojekt123".
 
 In der "style.css" schreibe man folgendes: 
