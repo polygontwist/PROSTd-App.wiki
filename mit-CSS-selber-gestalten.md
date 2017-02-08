@@ -44,9 +44,9 @@ Mit `.monatsliste .tr_krank_5074` wird die Zeile in der Tabelle angesprochen und
 
 Dann wird mit `.monatsliste .krank_5074` der Rand ausgeschaltet. 
 
-Das Projektitem in der besteht Monatsübersicht besteht aus mehreren Elementen, mit `.monatsliste .krank_5074 a` wird der Titel angesprochen und umgefärbt (kein hintergrund, weiße Textfarbe).
+Das Projektitem in der besteht Monatsübersicht besteht aus mehreren Elementen, mit `.monatsliste .krank_5074 a` wird der Titel angesprochen und umgefärbt (transparenter Hintergrund, weiße Textfarbe).
 
 Nun werden bei `.monatsliste .krank_5074 .inputKommentar` das nicht benötigte Komantarfeld ausgeblendet.
 
-Damit Bei Krankheitstagen auch die Monatlichen Gesammtstunden richtig berechnet werden können muß die **Projektart auf "U"** stehen. Neben der richtigen Stundenberechnung erbt der Projekteintrag in der Monatsliste auch die Styles von Urlaub (keine Anzeige der Art- und Stundeneingabefelder).
-Am besten man stellt die Defaultstundentyp in den Projekteinstellungen auf "U", dann wird jeder neue Eintrag in der Monatsliste richtig funktionieren.
+Damit bei Krankheitstagen auch die monatlichen Gesammtstunden richtig berechnet werden können, muss die **Projektart auf U** stehen. Neben der richtigen Stundenberechnung erbt der Projekteintrag in der Monatsliste auch die Styles von Urlaub (keine Anzeige der Art- und Stundeneingabefelder).
+Am besten man stellt die Defaultstundentyp in den Projekteinstellungen auf **U**, dann wird jeder neue Eintrag in der Monatsliste richtig funktionieren.
