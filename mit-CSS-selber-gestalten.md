@@ -46,5 +46,5 @@ Das Projektitem in der besteht Monatsübersicht besteht aus mehreren Elementen, 
 
 Nun werden bei `.monatsliste .krank_5074 .inputKommentar` das nicht benötigte Komantarfeld ausgeblendet.
 
-Damit Bei Krankheitstagen auch die Monatlichen Gesammtstunden richtig berechnet werden können muß die Projektart auf "U" stehen. Neben der richtigen Stundenberechnung erbt der Projekteintrag in der Monatsliste auch die Styles von Urlaub (keine Anzeige der Art- und Stundeneingabefelder).
+Damit Bei Krankheitstagen auch die Monatlichen Gesammtstunden richtig berechnet werden können muß die **Projektart auf "U"** stehen. Neben der richtigen Stundenberechnung erbt der Projekteintrag in der Monatsliste auch die Styles von Urlaub (keine Anzeige der Art- und Stundeneingabefelder).
 Am besten man stellt die Defaultstundentyp in den Projekteinstellungen auf "U", dann wird jeder neue Eintrag in der Monatsliste richtig funktionieren.
