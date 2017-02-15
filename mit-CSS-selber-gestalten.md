@@ -50,3 +50,6 @@ Nun werden bei `.monatsliste .krank_5074 .inputKommentar` das nicht benötigte K
 
 Damit bei Krankheitstagen auch die monatlichen Gesammtstunden richtig berechnet werden können, muss die **Projektart auf U** stehen. Neben der richtigen Stundenberechnung erbt der Projekteintrag in der Monatsliste auch die Styles von Urlaub (keine Anzeige der Art- und Stundeneingabefelder).
 Am besten man stellt die Defaultstundentyp in den Projekteinstellungen auf **U**, dann wird jeder neue Eintrag in der Monatsliste richtig funktionieren.
+
+### Projektliste Projekte gestalten
+ab Version 0.1.10 haben die Einträge in der Projektliste auch Klassen zugewiesen und können gestaltet werden.
