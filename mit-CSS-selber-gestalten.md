@@ -60,4 +60,4 @@ Die Zeile Urlaub kann man mit folgendem Code einfärben:
 		background-color:rgba(255,204,153,0.2);
 	}
 
-.projektliste tr.pltr_ muss immer sthen, sonst werden die defaultwerte nicht überschrieben. 
+`.projektliste tr.pltr_` muss immer sthen, sonst werden die Defaultwerte nicht überschrieben. 
