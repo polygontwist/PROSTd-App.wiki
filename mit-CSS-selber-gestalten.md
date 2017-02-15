@@ -53,3 +53,9 @@ Am besten man stellt die Defaultstundentyp in den Projekteinstellungen auf **U**
 
 ### Projektliste Projekte gestalten
 ab Version 0.1.10 haben die Einträge in der Projektliste auch Klassen zugewiesen und können gestaltet werden.
+
+Die Zeile Urlaub kann man mit folgendem Code einfärben:
+
+	.tr_urlaub{
+		background-color:rgba(255,204,153,0.2);
+	}
