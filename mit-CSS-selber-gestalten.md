@@ -56,6 +56,6 @@ ab Version 0.1.10 haben die Einträge in der Projektliste auch Klassen zugewiese
 
 Die Zeile Urlaub kann man mit folgendem Code einfärben:
 
-	.tr_urlaub{
+	.projektliste .tr_urlaub{
 		background-color:rgba(255,204,153,0.2);
 	}
