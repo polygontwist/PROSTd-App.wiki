@@ -4,6 +4,7 @@ PROSTd ist ein kleines Tool um die eigenen Projektstunden zu erfassen.
 Dies kann hilfreich sein z. B. um für zukünftige Projekte einen Anhaltspunkt zu haben.
 
 Die aktuelle Version für Windows findet sich im Ordner "dist". 
+
 Man kann sich aber auch seine eigene Version für Mac oder Linux erstellen.
 * [[mit elektron selber kompilieren]]
 
