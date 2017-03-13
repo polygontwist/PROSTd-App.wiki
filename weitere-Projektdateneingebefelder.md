@@ -4,7 +4,7 @@ Dazu öffne man die entsprechende Projektdatei in einem Texteditor. Dort befinde
 > 	"isended":false,
 > 	"auftraggeber":"",
 > 	"projektleiter":"",
-> 	"startdatum":"2017-02-23",
+> 	"startdatum":"2017-03-13",
 > 	"enddatum":"",
 > 	"status":"",
 > 	"defaulttyp":"R",
@@ -17,7 +17,7 @@ Nun kann man dort z.B. "Bemerkung":"" hinzufügen. **Achtung, es dürfen nicht d
 > 	"isended":false,
 > 	"auftraggeber":"",
 > 	"projektleiter":"",
-> 	"startdatum":"2017-02-23",
+> 	"startdatum":"2017-03-13",
 > 	"enddatum":"",
 > 	"status":"",
 > 	"defaulttyp":"R",
@@ -25,6 +25,11 @@ Nun kann man dort z.B. "Bemerkung":"" hinzufügen. **Achtung, es dürfen nicht d
 > 	"gruppe":[],
 > 	"Bemerkung":""
 > }
+
 Hier muß hinter "gruppe":[] ein Komma gesetzt werden, danach kommt der neue Eintrag.
 
-Nun steht ein neues eingabefeld zur Verfügung.
+Nun steht ein neues Eingabefeld zur Verfügung.
+
+Nicht benötigte Felder können auch gelöscht werden.
+
+Daten in _`""`_ sind vom Typ String, _`[]`_ sind Arrays, wenn _`true`_ oder _`false`_ steht wird eine Schalter angezeigt (Typ=Checkbox).
