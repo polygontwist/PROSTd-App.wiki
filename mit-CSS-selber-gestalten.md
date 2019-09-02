@@ -1,6 +1,6 @@
 PROSTd bietet die Möglichkeit per CSS nach eigenen Wünschen gestaltet zu werden.
 
-_Tipp: Wenn in den Einstellungen der Developertoolbutton eingeschaltet wird, erscheint neben den Tabs ein Schalter mitdem man den HTML-Inspektor einschalten kann. So kann man die Stylevererbung der Elemente untersuchen oder Dinge ausprobieren._
+_Tipp: den Webinspektor kann man mit der Tastenkombination `STRG`+`d` aufrufen._
 
 ## Vorraussetzungen
 Im Datenverzeichnis ist eine Datei "style.css" anzulegen. Findet PROSTd beim start diese Datei vor, wird sie eingebunden und benutzt.
